@@ -1,15 +1,15 @@
 # Welcome to the Warbler Wiki
 [current link](google.com)
 ##
-..* [Backend Routes](./backend-routes) 
+* [Backend Routes](./backend-routes) 
 
-..* [Frontend Routes](./frontend-routes)
+* [Frontend Routes](./frontend-routes)
 
-..* [Schema](./schema)
+* [Schema](./schema)
 
-..* [Sample State](./sample-state)
+* [Sample State](./sample-state)
 
-..* [MVP List](./mvp-list)
+* [MVP List](./mvp-list)
 
-..* [Backend Routes](./backend-routes)
+* [Backend Routes](./backend-routes)
 ##
