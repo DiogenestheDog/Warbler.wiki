@@ -7,7 +7,6 @@
 | session_token   | string   | not null, indexed             |
 | password_digest | string   | not null                      |
 | email           | string   | not null, unique, indexed     |
-| age             | int      | not null                      |
 | created_at      | datetime | not null                      |
 | updated_at      | datetime | not null                      |
 
