@@ -1,4 +1,14 @@
 # Welcome to the Warbler Wiki
 [current link](google.com)
-[I'm a relative reference to a repository file](../blob/master/LICENSE)
-[Backend Routes](./backend-routes)
+
+..* ## [Backend Routes](./backend-routes) ##
+
+..* ## [Frontend Routes](./frontend-routes) ##
+
+..* ## [Schema](./schema) ##
+
+..* ## [Sample State](./sample-state) ##
+
+..* ## [MVP List](./mvp-list) ##
+
+..* ## [Backend Routes](./backend-routes) ##
