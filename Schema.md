@@ -36,6 +36,7 @@
 | id         | int      | not null, unique, primary key               |
 | type       | str      | not null, in [text, quote, img, conv, link] |
 | body       | text     |                                             |
+| likes      | int      | not null
 | user_id    | int      | not null, indexed, foreign_key              |
 | created_at | datetime | not null                                    |
 | updated_at | datetime | not null                                    |
